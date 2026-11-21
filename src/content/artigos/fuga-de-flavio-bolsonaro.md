@@ -2,7 +2,7 @@
 titulo: A fuga de Flávio Bolsonaro — no lugar dele, eu também teria ido
 descricao: Flávio não é inocente, e eu não estou aqui para defendê-lo. Mas quase metade do país votou nele, e quem decide o destino da família no STF é sempre o mesmo ministro.
 data: 2026-10-28
-atualizado: 2026-10-29
+atualizado: 2026-11-20
 tags: [Justiça, STF, Flávio Bolsonaro, oposição, eleições 2026]
 ---
 
@@ -119,6 +119,27 @@ Este é o quadro em 29 de outubro de 2026:
   Interpol. Até agora, não há decisão sobre o pedido.
 - **29 de outubro:** segundo o aliado Paulo Figueiredo, Flávio deve dar uma entrevista coletiva em Miami.
 
+## Atualização de 20/11: senador pelo celular, passaporte no STF
+
+Três semanas depois, Flávio continua nos Estados Unidos e continua senador. O mandato vai até janeiro de
+2027, e ele não comunicou a viagem ao Senado nem pediu afastamento.
+
+- **3 de novembro: votou dos EUA.** Pelo aplicativo do Senado, Flávio votou a favor da PEC da Segurança nos
+  dois turnos. O líder do governo, Randolfe Rodrigues, pediu a anulação dos votos. Davi Alcolumbre disse que
+  a sessão era semipresencial e que vai avaliar a questão. O Regimento manda o senador comunicar quando sai
+  do país, e a Mesa entende que o voto remoto vale para quem está no Brasil ou em missão oficial. Em caso
+  parecido, Alcolumbre anulou o voto de Eduardo Bolsonaro. Até agora, não decidiu sobre o de Flávio.
+- **Dos EUA, também nomeou** um ex-assessor de Eduardo para o próprio gabinete.
+- **20 de novembro: Moraes mantém as restrições.** No julgamento do recurso da defesa, no plenário virtual
+  da Primeira Turma do STF, o relator votou para manter o cancelamento dos passaportes, a proibição de
+  deixar o país e a de falar com Willer Tomaz. Para Moraes, a viagem confirmou a necessidade das medidas.
+  Faltam os votos de Flávio Dino, Cristiano Zanin e Cármen Lúcia, e o julgamento vai até 30 de novembro.
+
+**O que isso muda na minha opinião:** pouco. O STF mantém as medidas, e era o esperado, porque a ordem foi
+descumprida de fato. Mas o caso do voto remoto mostra outra coisa: a regra precisa valer igual para todos.
+Se o voto de Eduardo foi anulado, o de Flávio também tem que ser, ou o Senado precisa explicar por que não.
+Proteger um mandato por conveniência política, ou cassá-lo por pressa, são dois lados da mesma moeda.
+
 ## A investigação
 
 Flávio é **investigado** num inquérito do STF, junto com Willer Tomaz, por lavagem de dinheiro e evasão
@@ -129,6 +150,14 @@ conta da Alcazar Holdings, empresa do advogado. Tomaz já mora nos EUA. Os dois 
 irregularidade, e a assessoria de Flávio nega ter conta em conjunto com ele.
 
 ## Fontes
+
+**Atualização de 20/11**
+- [Moraes vota para manter apreensão de passaportes de Flávio Bolsonaro — Agência Brasil](https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-vota-para-manter-apreensao-de-passaportes-de-flavio-bolsonaro)
+- [Moraes rejeita recurso de Flávio Bolsonaro contra restrições — Gazeta do Povo](https://www.gazetadopovo.com.br/republica/moraes-vota-para-manter-passaportes-cancelados-e-restricoes-a-flavio-bolsonaro/)
+- [Nos EUA, Flávio Bolsonaro vota remotamente a favor da PEC da Segurança — Agência Brasil](https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/nos-eua-flavio-bolsonaro-vota-remotamente-favor-da-pec-da-seguranca)
+- [Alcolumbre diz que vai avaliar pedido para anular voto remoto de Flávio — CNN Brasil](https://www.cnnbrasil.com.br/politica/alcolumbre-diz-que-vai-avaliar-pedido-para-anular-voto-remoto-de-flavio/)
+- [Sem posição do Senado, regras sobre Flávio seguem indefinidas — Agência Brasil](https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/sem-posicao-do-senado-regras-sobre-flavio-seguem-indefinidas)
+- [Dos EUA, Flávio nomeia ex-assessor de Eduardo para gabinete no Senado — Metrópoles](https://www.metropoles.com/colunas/igor-gadelha/dos-eua-flavio-nomeia-ex-assessor-de-eduardo-para-gabinete-no-senado)
 
 **A fuga**
 - [Flávio Bolsonaro fugiu para os EUA, diz agência Reuters — Agência Brasil](https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/flavio-bolsonaro-fugiu-para-os-eua-diz-agencia-reuters)

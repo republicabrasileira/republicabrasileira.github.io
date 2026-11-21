@@ -2,6 +2,7 @@
 titulo: A PEC da Segurança passou. Era isso que a gente queria?
 descricao: O Senado aprovou por unanimidade a PEC da Segurança Pública, sem a maioridade penal. É um avanço de arquitetura, não uma solução. E agora Lula não tem mais desculpa para não criar o Ministério da Segurança.
 data: 2026-11-04
+atualizado: 2026-11-20
 tags: [segurança pública, PEC da Segurança, Lula, maioridade penal, promessas]
 ---
 
@@ -95,6 +96,21 @@ Mas é bom não confundir: criar um ministério sem cargos novos é a parte fác
 promessas. A parte cara é outra conversa, e escrevi sobre ela em
 [A conta chegou](../a-conta-do-quarto-mandato/).
 
+## Atualização de 20/11: novembro está acabando
+
+Dezessete dias depois da aprovação, o placar é este:
+
+| O que foi prometido | Situação em 20/11 |
+|---|---|
+| Promulgar a PEC | Aprovada e enviada à promulgação; a sessão do Congresso ainda não aconteceu, e Lula quer participar da cerimônia |
+| MP criando o ministério "ainda em novembro" | Anunciada em 5 de novembro, **ainda não publicada** no Diário Oficial |
+| Ministro | Sem nome. Lincoln Gakiya disse à CNN que aceitaria o cargo, mas não recebeu convite |
+| Funcionamento | Segundo a CNN, o funcionamento pleno da pasta pode ficar para 2027, por falta de orçamento |
+
+Restam poucos dias para a promessa de "ainda em novembro". E, mesmo que a MP saia, o Congresso entra em
+recesso em 23 de dezembro: se não for votada antes, a decisão fica para os parlamentares eleitos em 2026. Um detalhe curioso: Flávio Bolsonaro votou a favor da PEC pelo celular, dos Estados Unidos, e
+o governo pediu a anulação do voto (contei essa história [aqui](../fuga-de-flavio-bolsonaro/)).
+
 ## O que cobrar
 
 1. **Ministério da Segurança criado em novembro**, com ministro técnico, orçamento definido e metas
@@ -120,3 +136,12 @@ promessas. A parte cara é outra conversa, e escrevi sobre ela em
 - [Aprovação da PEC da Segurança abre caminho para Lula criar ministério — CNN Brasil](https://www.cnnbrasil.com.br/politica/aprovacao-da-pec-da-seguranca-abre-caminho-para-lula-criar-ministerio/)
 - [Após eleições, foco de Lula é consolidar Ministério da Segurança este mês — Metrópoles](https://www.metropoles.com/brasil/apos-eleicoes-foco-de-lula-e-consolidar-ministerio-da-seguranca-este-mes)
 - [Lula comemora aprovação de PEC da Segurança Pública e reafirma criação de ministério — Agência Gov](https://agenciagov.ebc.com.br/noticias/lula-comemora-aprovacao-de-pec-da-seguranca-publica-e-reafirma-criacao-de-ministerio)
+
+**Atualização de 20/11**
+- [PEC 18/2025, tramitação — Senado Federal](https://www25.senado.leg.br/web/atividade/materias/-/materia/172997)
+- [Lula e a promulgação da PEC da Segurança — Metrópoles](https://www.metropoles.com/colunas/milena-teixeira/lula-e-a-promulgacao-da-pec-da-seguranca)
+- [Lula diz que enviará MP para criar Ministério da Segurança Pública — InfoMoney](https://www.infomoney.com.br/politica/lula-diz-que-enviara-mp-para-criar-ministerio-da-seguranca-publica/)
+- [Lincoln Gakiya diz que aceitaria ser ministro da Segurança Pública de Lula — CNN Brasil](https://www.cnnbrasil.com.br/politica/lincoln-gakiya-diz-que-aceitaria-ser-ministro-da-seguranca-publica-de-lula/)
+- [Nome para ministro da Segurança Pública segue em debate — CNN Brasil](https://www.cnnbrasil.com.br/politica/nome-para-ministro-da-seguranca-publica-segue-em-debate/)
+- [Instalação de Ministério da Segurança pode ficar para 2027 — CNN Brasil](https://www.cnnbrasil.com.br/blogs/isabel-mega/eleicoes/instalacao-de-ministerio-da-seguranca-pode-ficar-para-2027/)
+- [Nos EUA, Flávio Bolsonaro vota remotamente a favor da PEC da Segurança — Agência Brasil](https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/nos-eua-flavio-bolsonaro-vota-remotamente-favor-da-pec-da-seguranca)

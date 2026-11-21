@@ -18,8 +18,18 @@ promessas:
       Aprovada pelo Senado por 75 a 1 em 14/10/2026 e promulgada como Emenda Constitucional 141 em
       16/10/2026, nove dias antes do 2º turno (Flávio Bolsonaro também votou a favor). A escala vira 5x2,
       com máximo de 42 horas semanais 60 dias após a publicação e 40 horas cerca de 14 meses depois, sem
-      redução de salário. A cobrança agora é a implantação e o efeito sobre o emprego.
+      redução de salário. Em 19/11/2026, Lula assinou o decreto que regulamenta a mudança: o limite cai para
+      42 horas em 16/12/2026 e para 40 horas em dezembro de 2027. No STF, Flávio Dino negou o pedido da CNI
+      e da CNC para adiar a data, mas flexibilizou a transição (jornada de até 8h24 por dia sem hora extra
+      sobre os 24 minutos e folgas distribuídas no mês, por negociação coletiva); o referendo da liminar
+      foi interrompido por pedido de Fux. A cobrança agora é a implantação e o efeito sobre o emprego.
     fontes:
+      - titulo: Lula assina decreto que regulamenta jornada de trabalho 5x2 — CNN Brasil
+        url: https://www.cnnbrasil.com.br/politica/lula-assina-decreto-que-regulamenta-jornada-de-trabalho-5x2/
+      - titulo: Dino mantém prazo inicial da 5x2, mas flexibiliza regra de transição — Agência Brasil
+        url: https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-mantem-prazo-inicial-da-5x2-mas-flexibiliza-regra-de-transicao
+      - titulo: STF tem 4 votos para manter liminar com regras para escala 5x2 — Agência Brasil
+        url: https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-tem-4-votos-para-manter-liminar-com-regras-para-escala-5x2
       - titulo: Congresso promulga emenda do fim da 6x1; escala 5x2 começa em 60 dias — Agência Brasil
         url: https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/congresso-promulga-emenda-do-fim-da-6x1-escala-5x2-comeca-em-60-dias
       - titulo: Senado aprova fim da escala 6x1 e redução da jornada — Agência Brasil
@@ -35,8 +45,15 @@ promessas:
       Promessa repetida de 2022, quando não foi cumprida. A condição que Lula impôs foi atendida: o Senado
       aprovou a PEC da Segurança Pública por 75 a 0 em 03/11/2026, e o texto vai à promulgação. Em
       05/11/2026, Lula anunciou que vai criar o ministério por medida provisória, separando a pasta do
-      Ministério da Justiça. Até 10/11/2026, a MP ainda não tinha sido publicada no Diário Oficial.
+      Ministério da Justiça. Até 20/11/2026, a MP ainda não tinha sido publicada no Diário Oficial, a PEC
+      aguardava a sessão de promulgação e não havia ministro escolhido (o promotor Lincoln Gakiya, cotado,
+      disse que aceitaria o convite). Segundo a CNN, o funcionamento pleno da pasta pode ficar para 2027,
+      por falta de orçamento.
     fontes:
+      - titulo: Lincoln Gakiya diz que aceitaria ser ministro da Segurança Pública de Lula — CNN Brasil
+        url: https://www.cnnbrasil.com.br/politica/lincoln-gakiya-diz-que-aceitaria-ser-ministro-da-seguranca-publica-de-lula/
+      - titulo: Instalação de Ministério da Segurança pode ficar para 2027 — CNN Brasil
+        url: https://www.cnnbrasil.com.br/blogs/isabel-mega/eleicoes/instalacao-de-ministerio-da-seguranca-pode-ficar-para-2027/
       - titulo: Confira as promessas de Lula em caso de reeleição — O Povo
         url: https://www.opovo.com.br/noticias/politica/eleicoes/2026/10/24/confira-as-promessas-de-lula-em-caso-de-reeleicao.html
       - titulo: Senado aprova PEC da Segurança Pública sem redução da maioridade penal — Agência Brasil
@@ -95,8 +112,19 @@ promessas:
 
   - titulo: Manter o aumento real do salário mínimo
     tema: Custo de vida
-    status: nao_iniciada
-    fontes: *opovo
+    status: em_andamento
+    analise: >-
+      O projeto de Orçamento de 2027 prevê salário mínimo de R$ 1.741, com ganho real estimado de 2,3%, pela
+      regra da Lei 14.663/2023 (inflação do INPC mais o crescimento do PIB de dois anos antes, com ganho real
+      limitado a 2,5%). O valor final depende do INPC de novembro e sai por decreto em dezembro, para valer
+      a partir de 1º de janeiro.
+    fontes:
+      - titulo: Confira as promessas de Lula em caso de reeleição — O Povo
+        url: https://www.opovo.com.br/noticias/politica/eleicoes/2026/10/24/confira-as-promessas-de-lula-em-caso-de-reeleicao.html
+      - titulo: Orçamento de 2027 tem salário mínimo de R$ 1.741 — Agência Câmara
+        url: https://www.camara.leg.br/noticias/1301496-orcamento-de-2027-tem-salario-minimo-de-r-1-741-e-reducao-de-despesas-com-pessoal
+      - titulo: "Salário mínimo de 2027: por que os R$ 1.741 previstos no orçamento ainda são uma estimativa — Correio Braziliense"
+        url: https://www.correiobraziliense.com.br/cbradar/salario-minimo-2027-previsao-valor-calculo/
     verificado: true
 
   - titulo: Zerar impostos sobre a cesta básica e ampliar o cashback de impostos
@@ -125,11 +153,21 @@ promessas:
 
   - titulo: Comprar a dívida das famílias junto aos bancos
     tema: Custo de vida
-    status: nao_iniciada
+    status: em_andamento
     analise: >-
-      Anunciada no pronunciamento em rede nacional de 08/11/2026, sem detalhes de tamanho, custo, prazo ou
-      fonte do dinheiro.
+      Reafirmada no pronunciamento de 08/11/2026, é o Desenrola 3.0, anunciado antes da eleição: a União
+      compra dos bancos, em leilão, carteiras de dívidas de cartão de crédito e crédito pessoal, com desconto
+      mínimo de 90%, e depois renegocia com as famílias. A Fazenda já publicou a chamada de interesse para os
+      credores (Portaria 3.127). As estimativas de tamanho divergem; segundo o Metrópoles, a previsão inicial
+      é renegociar R$ 90 bilhões, com custo máximo de R$ 9 bilhões para os cofres públicos. Até 20/11/2026,
+      nenhum resultado de leilão tinha sido divulgado.
     fontes:
+      - titulo: Governo anuncia Desenrola 3.0 e espera desconto de 90% em dívidas — CNN Brasil
+        url: https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-anuncia-desenrola-3-0-e-espera-desconto-de-90-em-dividas/
+      - titulo: Portaria traz edital de chamada de interesse para leilão de dívidas do Desenrola 3.0 — InfoMoney
+        url: https://www.infomoney.com.br/brasil/portaria-traz-edital-de-chamada-de-interesse-para-leilao-de-dividas-do-desenrola-3-0/
+      - titulo: Previsão inicial de renegociação no Desenrola 3.0 é de R$ 90 bilhões — Metrópoles
+        url: https://www.metropoles.com/brasil/previsao-inicial-de-renegociacao-no-desenrola-3-0-e-de-r-90-bilhoes
       - titulo: Pronunciamento do presidente Lula à nação, 08/11/2026 — Planalto
         url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/discursos-e-pronunciamentos/2026/11/pronunciamento-do-presidente-lula-a-nacao
       - titulo: Em pronunciamento, Lula promete criar condições para reduzir taxa de juros — Exame

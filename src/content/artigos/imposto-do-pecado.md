@@ -2,7 +2,7 @@
 titulo: "Imposto do pecado: pecado de quem?"
 descricao: O governo publicou a medida provisória que define o Imposto Seletivo, o "imposto do pecado". Carro entrou na lista, refrigerante paga, o açúcar puro tem imposto zero e a loteria do próprio governo paga só 0,5%. Em 2027 a promessa é não aumentar a carga, mas a conta de R$ 42 bilhões, o risco de contrabando e o que vem em 2028 dizem muito sobre o objetivo real.
 data: 2026-11-09
-atualizado: 2026-11-10
+atualizado: 2026-11-20
 tags: [impostos, reforma tributária, Imposto Seletivo, custo de vida, contrabando, contas públicas]
 ---
 
@@ -155,6 +155,14 @@ E há três pontos que o governo fala menos:
    alíquota média do novo IVA em torno de **28%**. Se ficar nesse nível, será a maior do mundo, acima dos 27%
    da Hungria. O Imposto Seletivo vem por cima disso.
 
+**Atualização (20/11):** a MP está na comissão mista de deputados e senadores, que dá o primeiro parecer
+antes dos plenários da Câmara e do Senado. Segundo o Metrópoles, quatro deputados ainda disputavam a
+relatoria, escolha que cabe a Hugo Motta, e o governo tenta evitar mudanças no texto. E há um relógio
+correndo: pelo artigo 62 da Constituição, medida provisória que cria ou aumenta imposto, fora algumas
+exceções que não incluem o Imposto Seletivo, só vale no ano seguinte se for convertida em lei **até 31 de
+dezembro** do ano em que foi editada. Com o recesso começando em 23 de dezembro, o Congresso tem cerca de
+um mês para votar, se o governo quiser cobrar em fevereiro.
+
 ## O risco que ninguém quer olhar: o contrabando
 
 Imposto alto sobre produto fácil de atravessar a fronteira tem um efeito conhecido. O cigarro é o
@@ -292,6 +300,11 @@ quem votou em Lula e de quem votou em Flávio. Ficar em silêncio agora, de qual
 de novo, no bolso de quem menos pode pagar.
 
 ## Fontes
+
+**Atualização de 20/11**
+- [MPV 1399/2026, tramitação — Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176208)
+- [Cada dia sua agonia, Lula tem pressa nas últimas pautas da tributária — Metrópoles](https://www.metropoles.com/colunas/matheus-leitao/cada-dia-sua-agonia-lula-tem-pressa-nas-ultimas-pautas-da-tributaria)
+- [Constituição Federal, art. 62, § 2º — Planalto](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm)
 
 **A medida provisória e as alíquotas**
 - [Imposto do pecado: entenda cobrança sobre cigarros, bebidas e veículos — Agência Brasil](https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/imposto-do-pecado-entenda-cobranca-sobre-cigarros-bebidas-e-veiculos)

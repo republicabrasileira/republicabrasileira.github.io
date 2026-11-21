@@ -2,8 +2,8 @@
 titulo: "A conta chegou: dólar, Selic travada e o maior juro real do mundo"
 descricao: Dez dias depois da reeleição, o dólar disparou, o Banco Central parou de cortar juros e o Brasil voltou ao topo do ranking de juro real. A campanha prometeu gasto novo; agora alguém vai ter que pagar. E, para quem tem dinheiro guardado, onde ele rende mais.
 data: 2026-11-05
-atualizado: 2026-11-10
-tags: [contas públicas, Selic, juros, Lula, mercado, promessas, investimentos]
+atualizado: 2026-11-20
+tags: [contas públicas, Selic, juros, Lula, mercado, promessas, investimentos, ajuste fiscal]
 ---
 
 A eleição foi em 25 de outubro. Em dez dias, três recados chegaram ao governo, e os três dizem a mesma
@@ -121,6 +121,39 @@ E o mercado respondeu no mesmo tom:
 O dólar está acima até dos R$ 5,40 do dia seguinte à eleição. E, segundo o Metrópoles, o mercado já não
 espera ver a Selic abaixo de 10% durante o governo Lula e o mandato de Galípolo no Banco Central.
 
+## Atualização de 20/11: o ajuste passou no Senado, e o dólar subiu mesmo assim
+
+Dez dias depois, apareceu a primeira resposta concreta: o **projeto de ajuste fiscal** (PLP 299/2026),
+apresentado por Jaques Wagner a pedido do governo e relatado por Eduardo Braga (MDB-AM). O Senado aprovou o
+texto principal em 12 de novembro, por **45 a 31**, e concluiu a votação em 18 de novembro. O que ele faz:
+
+| Medida | O que muda |
+|---|---|
+| Limite de crescimento dos gastos | Nos anos em que o governo precisar conter despesas, o aumento real cai de **2,5% para 2%** ao ano, a partir de 2027 |
+| Benefícios tributários | Corte de **10%** nas isenções e descontos de impostos |
+| Bloqueio de despesas | O governo pode bloquear gastos para buscar o **centro** da meta fiscal, e não só o limite de baixo |
+| Estados | Parte dos repasses da Lei Kandir pode ser adiada; houve acordo para manter R$ 2 bilhões por ano entre 2028 e 2030 |
+| Efeito estimado pelo governo | Melhora de **R$ 45,1 bilhões a R$ 56,1 bilhões** no resultado de 2027 |
+
+O texto ainda precisa passar pela **Câmara**, que não marcou data para votar.
+
+E o mercado? Na quinta-feira, 19, o dólar fechou em **R$ 5,93**, a sexta alta seguida, mesmo com o Banco
+Central vendendo cerca de **US$ 1 bilhão** para segurar a cotação. Na semana, a moeda subiu perto de 5%, e o
+Ibovespa caiu 3,53%. O boletim Focus de 16 de novembro já tinha elevado a previsão de inflação e da Selic
+para 2027.
+
+| Indicador | 10/11 | 19/11 |
+|---|---|---|
+| Dólar | R$ 5,58 | **R$ 5,93** |
+| Selic | 13,75% | 13,75% (próxima reunião do Copom em dezembro) |
+
+**Minha leitura:** é a primeira vez que o governo põe no papel algo parecido com a lista que eu cobrava, e
+isso é mérito. Mas o mercado respondeu com o dólar subindo, e há duas explicações possíveis, que não se
+excluem: a conta parece pequena perto do buraco (a IFI fala em déficit de R$ 145 bilhões em 2027), e o
+ajuste ainda depende da Câmara. Pelo que foi divulgado, o pacote mexe mais em benefícios tributários, em
+bloqueios e no ritmo de crescimento dos gastos do que em cortes de despesas obrigatórias. Ou seja, segura
+o acelerador, mas não mostra onde o carro vai frear.
+
 ## Por que isso pesa no seu bolso
 
 Juro alto não é problema só de banqueiro. Ele chega em todo mundo:
@@ -206,20 +239,31 @@ O teste de verdade era o pronunciamento de domingo e o Orçamento de 2027: ver o
 vai ter coragem de dizer isso com a mesma clareza com que prometeu na campanha. O pronunciamento veio, e a
 lista de cortes não. A resposta chegou dois dias depois, no dólar a R$ 5,58 e num Banco Central avisando que
 a desconfiança pode durar anos. Falar em "ajuste sem cavalo de pau" é fácil. Mostrar a lista é o que acalma
-o dólar e, com ele, os juros. Ela continua faltando.
+o dólar e, com ele, os juros. Ela continua faltando. (Em 20/11: o ajuste aprovado no Senado é um primeiro
+passo, mas o dólar a R$ 5,93 mostra que ainda não convenceu.)
 
 ## O que cobrar
 
 1. **Um plano fiscal de quatro anos**, como pede a IFI, dizendo quais promessas serão cumpridas, quando e
    com que dinheiro.
-2. **A lista de cortes de gastos obrigatórios**, com valores e prazos, que a Fazenda diz que vai fazer e
-   ainda não apresentou.
+2. **A lista de cortes de gastos obrigatórios**, com valores e prazos. O ajuste aprovado no Senado em
+   novembro limita o crescimento dos gastos e corta benefícios tributários, mas ainda não diz quais
+   despesas obrigatórias vão diminuir. E a Câmara precisa votá-lo.
 3. **O custo de cada promessa nova antes de ela sair do papel**, começando pelo Pé-de-Meia universitário e
    pela tarifa zero, que ainda não têm estimativa oficial.
 4. **Diretoria completa no Banco Central.** Dois mandatos de diretores venceram no fim de 2025 e Lula ainda
    não mandou os substitutos ao Senado, deixando o Copom desfalcado.
 
 ## Fontes
+
+**Atualização de 20/11**
+- [Texto principal do ajuste fiscal é aprovado pelo Senado (12/11/2026) — Senado Notícias](https://www12.senado.leg.br/noticias/materias/2026/11/12/texto-principal-do-ajuste-fiscal-e-aprovado-pelo-senado)
+- [Senado completa votação, e ajuste fiscal segue para a Câmara (18/11/2026) — Senado Notícias](https://www12.senado.leg.br/noticias/materias/2026/11/18/senado-completa-votacao-e-ajuste-fiscal-segue-para-a-camara)
+- [Veja os pontos principais do projeto de ajuste fiscal aprovado pelo Senado — InfoMoney](https://www.infomoney.com.br/politica/veja-os-pontos-principais-do-projeto-de-ajuste-fiscal-aprovado-pelo-senado/)
+- [Senado aprova pacote fiscal de até R$ 60 bilhões; veja o que muda — Exame](https://exame.com/economia/senado-aprova-pacote-fiscal-de-ate-r-60-bilhoes-veja-o-que-muda/)
+- [Ibovespa encerra com nova baixa e semana termina negativa; dólar dispara a R$ 5,9 (19/11/2026) — InfoMoney](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-19112026/)
+- [Dólar dispara a R$ 5,93 mesmo após Banco Central vender US$ 1 bilhão — IstoÉ](https://istoe.com.br/dolar-hoje-19-novembro-2026-alta-593-banco-central)
+- [Focus: mercado eleva previsões de inflação e Selic para 2027 — SBT News](https://sbtnews.sbt.com.br/noticia/economia/focus-mercado-eleva-previsoes-de-inflacao-e-selic-para-2027)
 
 **Atualização de 10/11**
 - [Galípolo fala sobre juros, confiança e câmbio (10/11/2026) — g1](https://g1.globo.com/economia/noticia/2026/11/10/galipolo-juros-confianca-mercado-economia-cambio.ghtml)

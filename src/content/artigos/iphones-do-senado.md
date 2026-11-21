@@ -2,6 +2,7 @@
 titulo: "iPhone 18 Pro para senador: R$ 6 milhões e um recado errado"
 descricao: O Senado abriu licitação de R$ 6 milhões para 425 celulares, entre eles 95 iPhones de última geração para senadores e diretores. O valor é pequeno perto do orçamento da Casa, mas o recado é péssimo, e chega na mesma semana em que se discute quem vai pagar a conta do ajuste fiscal.
 data: 2026-11-10
+atualizado: 2026-11-20
 tags: [Senado, gastos públicos, privilégios, Congresso, contas públicas]
 ---
 
@@ -59,6 +60,18 @@ A reação veio dos dois lados, o que já diz alguma coisa:
 Até a noite desta terça-feira, o pregão **continuava aberto**. Não havia decisão judicial nem do TCU
 suspendendo a licitação, e o Senado não tinha recuado.
 
+**Atualização (20/11):** em dez dias, a licitação foi decidida, barrada e liberada de novo.
+
+| Data | O que aconteceu |
+|---|---|
+| Pregão concluído | A **Claro** ficou em primeiro lugar, com proposta de **R$ 4,96 milhões** para 48 meses, cerca de 18% abaixo da estimativa. O pacote segue o mesmo: 95 iPhones 18 Pro de 512 GB e 330 celulares Android, em comodato |
+| 17/11 | O juiz federal Arthur Pinheiro Chaves, da 18ª Vara Cível de Brasília, atende à ação popular de Nikolas Ferreira e **suspende** a homologação e a assinatura do contrato. Na decisão, questiona a necessidade específica do iPhone 18 Pro, já que o próprio edital também prevê aparelhos Android |
+| 19/11 | A presidente do TRF-1, desembargadora Maria do Carmo Cardoso, **derruba a liminar** e libera o pregão, citando a proximidade da nova legislatura, em 1º de fevereiro de 2027 |
+
+Com isso, o Senado pode homologar o resultado e assinar o contrato. A discussão sobre o mérito da ação
+continua na Justiça. O preço final ficou abaixo dos R$ 6 milhões, como o pregão por menor preço permitia
+esperar, mas a exigência da marca continua lá, e é ela o problema.
+
 ## Isso é "o governo"?
 
 Não. O Senado é o Poder Legislativo, com orçamento próprio e independente do Executivo. A compra é
@@ -110,6 +123,12 @@ no bolso.
    o iPhone e usar o próprio celular, como muitos trabalhadores fazem.
 
 ## Fontes
+
+**Atualização de 20/11**
+- [Senado conclui pregão de iPhones para parlamentares por R$ 4,9 milhões — Metrópoles](https://www.metropoles.com/brasil/senado-conclui-pregao-de-iphones-para-parlamentares-por-r-49-milhoes)
+- [Claro vence pregão de iPhones do Senado por R$ 4,96 milhões — Gazeta do Povo](https://www.gazetadopovo.com.br/republica/claro-licitacao-iphones-senado/)
+- [Juiz federal atende Nikolas Ferreira e suspende licitação de iPhones do Senado — Gazeta do Povo](https://www.gazetadopovo.com.br/republica/juiz-federal-atende-nikolas-ferreira-e-suspende-licitacao-de-iphones-do-senado/)
+- [Desembargadora derruba liminar e libera compra de iPhones para senadores — CNN Brasil](https://www.cnnbrasil.com.br/politica/desembargadora-derruba-liminar-e-libera-compra-de-iphones-para-senadores/)
 
 **A licitação**
 - [Senado prevê gastar R$ 6 milhões com iPhones 18 Pro e celulares para parlamentares — InfoMoney](https://www.infomoney.com.br/politica/senado-preve-gastar-r-6-milhoes-com-iphones-18-pro-e-celulares-para-parlamentares/)
