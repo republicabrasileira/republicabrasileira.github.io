@@ -131,7 +131,7 @@ Está. Não na ideia, que foi aprovada quase por unanimidade, mas na **implanta�
    transição para MEIs, microempresas e empresas de pequeno porte. Essa lei **não existe**. Dino deu ao
    Congresso 180 dias para fazê-la e citou exatamente quem mais vai sentir: padarias, confecções, mercadinhos,
    restaurantes de bairro e oficinas.
-4. **Convenções coletivas caem de uma vez.** Acordos assinados para valer até 2027 perdem as cláusulas
+4. **Convenções coletivas caem de uma vez.** Acordos coletivos ainda em vigor perdem as cláusulas
    incompatíveis em 16 de dezembro, no meio do movimento de fim de ano no comércio.
 
 ## Quem fica de fora, e quem tem regra diferente
