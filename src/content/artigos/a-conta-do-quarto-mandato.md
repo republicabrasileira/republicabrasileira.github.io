@@ -2,7 +2,7 @@
 titulo: "A conta chegou: dólar, Selic travada e o maior juro real do mundo"
 descricao: Dez dias depois da reeleição, o dólar disparou, o Banco Central parou de cortar juros e o Brasil voltou ao topo do ranking de juro real. A campanha prometeu gasto novo; agora alguém vai ter que pagar. E, para quem tem dinheiro guardado, onde ele rende mais.
 data: 2026-11-05
-atualizado: 2026-11-20
+atualizado: 2026-11-25
 tags: [contas públicas, Selic, juros, Lula, mercado, promessas, investimentos, ajuste fiscal]
 ---
 
@@ -154,6 +154,15 @@ ajuste ainda depende da Câmara. Pelo que foi divulgado, o pacote mexe mais em b
 bloqueios e no ritmo de crescimento dos gastos do que em cortes de despesas obrigatórias. Ou seja, segura
 o acelerador, mas não mostra onde o carro vai frear.
 
+## Atualização de 25/11: o ajuste virou lei
+
+A Câmara aprovou o texto do Senado sem mudanças na madrugada de 24 de novembro, por **353 a 128**, e Lula
+sancionou no mesmo dia, sem vetos: é a **Lei Complementar 239/2026**. Além do que estava na tabela acima, o
+corte nos benefícios tributários subiu para **20%**. O dólar caiu a **R$ 5,82** no dia 25, mais pela
+especulação sobre o nome da Fazenda do que pela lei, e o governo já discute uma PEC sobre as despesas
+obrigatórias. Escrevi sobre o que foi aprovado e o que falta em
+[O ajuste passou](../ajuste-fiscal-sancionado/).
+
 ## Por que isso pesa no seu bolso
 
 Juro alto não é problema só de banqueiro. Ele chega em todo mundo:
@@ -248,13 +257,17 @@ passo, mas o dólar a R$ 5,93 mostra que ainda não convenceu.)
    com que dinheiro.
 2. **A lista de cortes de gastos obrigatórios**, com valores e prazos. O ajuste aprovado no Senado em
    novembro limita o crescimento dos gastos e corta benefícios tributários, mas ainda não diz quais
-   despesas obrigatórias vão diminuir. E a Câmara precisa votá-lo.
+   despesas obrigatórias vão diminuir. (Em 25/11: virou lei, e a lista ficou para uma PEC ainda sem texto.)
 3. **O custo de cada promessa nova antes de ela sair do papel**, começando pelo Pé-de-Meia universitário e
    pela tarifa zero, que ainda não têm estimativa oficial.
 4. **Diretoria completa no Banco Central.** Dois mandatos de diretores venceram no fim de 2025 e Lula ainda
    não mandou os substitutos ao Senado, deixando o Copom desfalcado.
 
 ## Fontes
+
+**Atualização de 25/11**
+- [Lei do ajuste fiscal é sancionada sem vetos e já está em vigor — Agência Câmara](https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor)
+- [Ajuste fiscal de R$ 50 bi foi aprovado. Por que Lula já prepara outro? — InfoMoney](https://www.infomoney.com.br/politica/ajuste-fiscal-de-r-50-bi-foi-aprovado-por-que-lula-ja-prepara-outro/)
 
 **Atualização de 20/11**
 - [Texto principal do ajuste fiscal é aprovado pelo Senado (12/11/2026) — Senado Notícias](https://www12.senado.leg.br/noticias/materias/2026/11/12/texto-principal-do-ajuste-fiscal-e-aprovado-pelo-senado)

@@ -22,8 +22,18 @@ promessas:
       42 horas em 16/12/2026 e para 40 horas em dezembro de 2027. No STF, Flávio Dino negou o pedido da CNI
       e da CNC para adiar a data, mas flexibilizou a transição (jornada de até 8h24 por dia sem hora extra
       sobre os 24 minutos e folgas distribuídas no mês, por negociação coletiva); o referendo da liminar
-      foi interrompido por pedido de Fux. A cobrança agora é a implantação e o efeito sobre o emprego.
+      foi interrompido por pedido de Fux. Em 23/11/2026, o Ministério do Trabalho publicou a Portaria 2.041,
+      com as regras complementares (duas folgas semanais de 24 horas, uma de preferência no domingo, e
+      divisor do salário-hora de 210), e a AGU pediu ao STF que declare a liminar de Dino sem efeito, por
+      causa do decreto. Em 24/11, a CNI foi ao STF contra o decreto e a portaria, alegando que só uma lei
+      poderia criar essas obrigações. A cobrança agora é a implantação e o efeito sobre o emprego.
     fontes:
+      - titulo: Governo Federal publica portaria com regras complementares para aplicação da escala 5x2 — Ministério do Trabalho
+        url: https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2
+      - titulo: "Escala 5x2: AGU pede ao STF que derrube liminar de Flávio Dino após decreto de Lula — Exame"
+        url: https://exame.com/brasil/escala-5x2-agu-pede-ao-stf-que-derrube-liminar-de-flavio-dino-apos-decreto-de-lula/
+      - titulo: CNI aciona o STF contra portaria do governo que cria regras para a 5x2 — Metrópoles
+        url: https://www.metropoles.com/brasil/cni-aciona-o-stf-contra-portaria-do-governo-que-cria-regras-para-a-5x2
       - titulo: Lula assina decreto que regulamenta jornada de trabalho 5x2 — CNN Brasil
         url: https://www.cnnbrasil.com.br/politica/lula-assina-decreto-que-regulamenta-jornada-de-trabalho-5x2/
       - titulo: Dino mantém prazo inicial da 5x2, mas flexibiliza regra de transição — Agência Brasil
@@ -48,8 +58,16 @@ promessas:
       Ministério da Justiça. Até 20/11/2026, a MP ainda não tinha sido publicada no Diário Oficial, a PEC
       aguardava a sessão de promulgação e não havia ministro escolhido (o promotor Lincoln Gakiya, cotado,
       disse que aceitaria o convite). Segundo a CNN, o funcionamento pleno da pasta pode ficar para 2027,
-      por falta de orçamento.
+      por falta de orçamento. Em 25/11/2026, o prazo de cerca de 15 dias que Alcolumbre tinha dado para
+      promulgar a PEC já tinha passado sem data marcada (ele disse que ainda vai conversar com os senadores),
+      e a MP continuava em discussão. No mesmo dia, Lula reuniu os ex-ministros da Justiça Ricardo
+      Lewandowski, Tarso Genro e Flávio Dino para discutir o novo ministério; segundo o Metrópoles, o anúncio
+      deve sair até 05/12. Os nomes citados são Chico Lucas, Lincoln Gakiya e Rui Costa.
     fontes:
+      - titulo: "PEC da Segurança: Davi Alcolumbre discutirá promulgação com senadores (25/11/2026) — TV Senado"
+        url: https://www12.senado.leg.br/tv/plenario-e-comissoes/coletiva-de-imprensa/2026/11/pec-da-seguranca-davi-alcolumbre-discutira-promulgacao-com-senadores-2013-25-11-26
+      - titulo: Lula se reúne com ex-ministros da Justiça para debater formação de governo — Metrópoles
+        url: https://www.metropoles.com/brasil/lula-se-reune-com-ex-ministros-da-justica-para-debater-formacao-de-governo
       - titulo: Lincoln Gakiya diz que aceitaria ser ministro da Segurança Pública de Lula — CNN Brasil
         url: https://www.cnnbrasil.com.br/politica/lincoln-gakiya-diz-que-aceitaria-ser-ministro-da-seguranca-publica-de-lula/
       - titulo: Instalação de Ministério da Segurança pode ficar para 2027 — CNN Brasil
@@ -77,12 +95,16 @@ promessas:
     status: nao_iniciada
     analise: >-
       Reafirmada no pronunciamento em rede nacional de 08/11/2026, ainda sem estimativa oficial de custo
-      para a versão universitária.
+      para a versão universitária. Depois da sanção do ajuste fiscal (LC 239/2026), em 24/11, o líder do
+      governo no Congresso, Randolfe Rodrigues, disse que a lei abre caminho para incluir o Pé-de-Meia
+      universitário no Orçamento de 2027.
     fontes:
       - titulo: Confira as promessas de Lula em caso de reeleição — O Povo
         url: https://www.opovo.com.br/noticias/politica/eleicoes/2026/10/24/confira-as-promessas-de-lula-em-caso-de-reeleicao.html
       - titulo: Pronunciamento do presidente Lula à nação, 08/11/2026 — Planalto
         url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/discursos-e-pronunciamentos/2026/11/pronunciamento-do-presidente-lula-a-nacao
+      - titulo: Sancionado ajuste fiscal com limite de 2% para despesas e apoio a promessas — Rádio Senado
+        url: https://www12.senado.leg.br/radio/1/noticia/2026/11/25/sancionado-ajuste-fiscal-com-limite-de-2-para-despesas-e-apoio-a-promessas
     verificado: true
 
   - titulo: Ensino em tempo integral em todas as escolas públicas
@@ -117,8 +139,12 @@ promessas:
       O projeto de Orçamento de 2027 prevê salário mínimo de R$ 1.741, com ganho real estimado de 2,3%, pela
       regra da Lei 14.663/2023 (inflação do INPC mais o crescimento do PIB de dois anos antes, com ganho real
       limitado a 2,5%). O valor final depende do INPC de novembro e sai por decreto em dezembro, para valer
-      a partir de 1º de janeiro.
+      a partir de 1º de janeiro. Em 25/11/2026, com o governo discutindo uma PEC para conter as despesas
+      obrigatórias, o ministro do Planejamento, Bruno Moretti, disse que a política de valorização do salário
+      mínimo será preservada.
     fontes:
+      - titulo: "Lula 4: o que já se sabe da agenda fiscal e o que o governo ainda precisa responder — InfoMoney"
+        url: https://www.infomoney.com.br/economia/lula-4-o-que-ja-se-sabe-da-agenda-fiscal-e-o-que-o-governo-ainda-precisa-responder/
       - titulo: Confira as promessas de Lula em caso de reeleição — O Povo
         url: https://www.opovo.com.br/noticias/politica/eleicoes/2026/10/24/confira-as-promessas-de-lula-em-caso-de-reeleicao.html
       - titulo: Orçamento de 2027 tem salário mínimo de R$ 1.741 — Agência Câmara
@@ -159,8 +185,8 @@ promessas:
       compra dos bancos, em leilão, carteiras de dívidas de cartão de crédito e crédito pessoal, com desconto
       mínimo de 90%, e depois renegocia com as famílias. A Fazenda já publicou a chamada de interesse para os
       credores (Portaria 3.127). As estimativas de tamanho divergem; segundo o Metrópoles, a previsão inicial
-      é renegociar R$ 90 bilhões, com custo máximo de R$ 9 bilhões para os cofres públicos. Até 20/11/2026,
-      nenhum resultado de leilão tinha sido divulgado.
+      é renegociar R$ 90 bilhões, com custo máximo de R$ 9 bilhões para os cofres públicos. Até 25/11/2026,
+      nenhum resultado nem data de leilão tinha sido divulgado.
     fontes:
       - titulo: Governo anuncia Desenrola 3.0 e espera desconto de 90% em dívidas — CNN Brasil
         url: https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-anuncia-desenrola-3-0-e-espera-desconto-de-90-em-dividas/
