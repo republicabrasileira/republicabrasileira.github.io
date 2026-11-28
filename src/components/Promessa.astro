@@ -6,12 +6,13 @@ interface Props {
   tema: string;
   status: Status;
   analise?: string;
+  // as fontes continuam no YAML para conferência, mas não são exibidas nos cartões
   fontes: { titulo: string; url: string }[];
   verificado: boolean;
   origem?: string;
 }
 
-const { titulo, tema, status, analise, fontes, verificado, origem } = Astro.props;
+const { titulo, tema, status, analise, verificado, origem } = Astro.props;
 ---
 
 <li class="promessa" data-status={status} data-tema={tema}>
@@ -21,17 +22,4 @@ const { titulo, tema, status, analise, fontes, verificado, origem } = Astro.prop
   {!verificado && <span class="aviso" title="Dados e fontes ainda não conferidos">rascunho</span>}
   <h3>{titulo}</h3>
   {analise && <p>{analise}</p>}
-  {
-    fontes.length > 0 && (
-      <ul class="fontes">
-        {fontes.map((f) => (
-          <li>
-            <a href={f.url} target="_blank" rel="noopener">
-              {f.titulo}
-            </a>
-          </li>
-        ))}
-      </ul>
-    )
-  }
 </li>
